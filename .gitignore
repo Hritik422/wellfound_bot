@@ -1,0 +1,32 @@
+# Project-Specific Credentials & State
+.env
+state.json
+
+# Node Modules
+node_modules/
+npm-debug.log
+npm-debug.log.*
+yarn-error.log
+yarn-debug.log
+yarn-debug.log.*
+pnpm-debug.log
+
+# Playwright (in case you add visual testing or traces later)
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# macOS System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor Directories and Files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
